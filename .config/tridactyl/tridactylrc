@@ -35,3 +35,7 @@ bindurl www.google.com f hint -Jc #search a
 " because the web site has its own keybindings.
 autocmd DocStart mail.google.com mode ignore
 autocmd DocStart monkeytype.com mode ignore
+autocmd DocStart linear.app mode ignore
+
+" Hide mode indicator (bottom right) in ignore mode (i.e., for the sites above)
+set modeindicatormodes {"ignore":"false"}
