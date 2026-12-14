@@ -5,8 +5,8 @@
         "dock": "right",
         "enable_feedback": false,
         "show_turn_stats": true,
-        "sidebar_side": "right",
         "thinking_display": "preview",
+        "threads_sidebar": { "position": "right" },
         "use_modifier_to_send": true
     },
     "agent_servers": {
@@ -105,7 +105,7 @@
         "auto_fold_dirs": false,
         "dock": "left",
         "entry_spacing": "standard",
-        "folder_icons": false,
+        "folder_indicator": "chevron",
         "hide_root": true,
         "indent_guides": { "show": "never" },
         "indent_size": 10,
