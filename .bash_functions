@@ -163,3 +163,13 @@ get_usb_speed() {
         cat "$f"
     done | column -t -s' '
 }
+
+# decode_uri - Decode URI
+#
+# Example:
+#   decode_uri 'https://mozilla.org/?x=%D1%88%D0%B5%D0%BB%D0%BB%D1%8B'
+#   # Expected: https://mozilla.org/?x=шеллы"
+function decode_uri() {
+    : "${*//+/ }"
+    echo -e "${_//%/\\x}"
+}
